@@ -812,6 +812,8 @@ Titles[6]="Campió"
 StartUpMessage="Últim Home de Peu. Quant de temps pots viure?"
 ; EN: GameName="Last Man Standing"
 GameName="Últim Home de Peu"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Últim Home de Peu - ja en marxa!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

@@ -13,6 +13,8 @@ AskNgStatsText="Aquest servidor té activada l'acumulació d'estadístiques. La 
 ActiveText="Actiu"
 ; EN: InactiveText="Inactive"
 InactiveText="Inactiu"
+; EN: SpecsName="Spectators"
+SpecsName="Espectadors"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"
