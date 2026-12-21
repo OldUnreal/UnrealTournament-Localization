@@ -13,6 +13,8 @@ AskNgStatsText="Auf diesem Server ist die Statistikakkumulation aktiviert. Dein 
 ActiveText="Aktiv"
 ; EN: InactiveText="Inactive"
 InactiveText="Inaktiv"
+; EN: SpecsName="Spectators"
+SpecsName="Zuschauer"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"
