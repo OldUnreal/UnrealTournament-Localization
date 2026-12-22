@@ -13,6 +13,8 @@ AskNgStatsText="Op deze server is het verzamelen van statistieken ingeschakeld. 
 ActiveText="Actief"
 ; EN: InactiveText="Inactive"
 InactiveText="Inactief"
+; EN: SpecsName="Spectators"
+SpecsName="Toeschouwers"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"

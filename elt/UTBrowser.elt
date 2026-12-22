@@ -13,6 +13,8 @@ AskNgStatsText="Αυτός ο διακομιστής έχει ενεργοποι
 ActiveText="Ενεργό"
 ; EN: InactiveText="Inactive"
 InactiveText="Ανενεργό"
+; EN: SpecsName="Spectators"
+SpecsName="Θεατές"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"

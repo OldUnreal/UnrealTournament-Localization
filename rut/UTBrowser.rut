@@ -13,6 +13,8 @@ AskNgStatsText="На этом сервере включено накоплени
 ActiveText="Активен"
 ; EN: InactiveText="Inactive"
 InactiveText="Неактивен"
+; EN: SpecsName="Spectators"
+SpecsName="Зрители"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"

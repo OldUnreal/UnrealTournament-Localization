@@ -13,6 +13,8 @@ AskNgStatsText="L'accumulation des statistiques est activée sur ce seveur. Votr
 ActiveText="Actif"
 ; EN: InactiveText="Inactive"
 InactiveText="Inactif"
+; EN: SpecsName="Spectators"
+SpecsName="Spectateurs"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"
