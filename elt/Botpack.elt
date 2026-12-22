@@ -814,6 +814,8 @@ Titles[6]="Πρωταθλητής"
 StartUpMessage="Τελευταίος Επιζών. Πόσο μπορείς να ζήσεις;"
 ; EN: GameName="Last Man Standing"
 GameName="Τελευταίος Επιζών"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Τελευταίος Επιζών - Ήδη σε εξέλιξη!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

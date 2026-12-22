@@ -811,6 +811,8 @@ Titles[6]="Kampioen"
 StartUpMessage="Laatste man die Staat. Hoe lang kun je blijven leven?"
 ; EN: GameName="Last Man Standing"
 GameName="Laatste man die rechtop Staat"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Laatste man die rechtop Staat - al in volle gang!"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"

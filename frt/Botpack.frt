@@ -812,6 +812,8 @@ Titles[6]="Champion"
 StartUpMessage="Dernier survivant. Combien de temps tiendrez-vous?"
 ; EN: GameName="Last Man Standing"
 GameName="Dernier Survivant"
+; EN: AltStartupMessage="Last Man Standing - already in progress!"
+AltStartupMessage="Dernier Survivant - Déjà en cours !"
 
 [VacuumZone]
 ; EN: DamageString="%o was depressurized"
