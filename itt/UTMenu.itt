@@ -443,6 +443,10 @@ ConfirmSurroundText="L'effetto surround richiede un ricevitore audio ad esso com
 NoMatureLanguageText="Nessuna Provoc. Volgare"
 ; EN: NoMatureLanguageHelp="If checked, voice taunts with mature language will not be played."
 NoMatureLanguageHelp="Se selezionata, esclude provocazioni verbali volgari."
+; EN: LegacyVolumeBoostText="Legacy Volume Boost"
+LegacyVolumeBoostText="Potenziamento volume (modalità legacy)"
+; EN: LegacyVolumeBoostHelp="If checked, UT will boost the volume of notification sounds through constructive interference."
+LegacyVolumeBoostHelp="Se selezionata, UT aumenterà il volume dei suoni di notifica tramite interferenza costruttiva."
 
 [UTSettingsCWindow]
 ; EN: TranslocText="Translocator"

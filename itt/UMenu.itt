@@ -1365,6 +1365,11 @@ SupportURLHelp="Clicca qui per accedere alla pagina web del supporto tecnico di 
 AboutName="Riconoscimenti &Unreal Tournament"
 ; EN: AboutHelp="See the credits about who created Unreal Tournament."
 AboutHelp="Mostra chi ha creato Unreal Tournament."
+; EN: TermsOfServiceName="Terms Of Service"
+TermsOfServiceName="Termini di servizio"
+; EN: TermsOfServiceHelp="Click to open the terms of service for UT in your browser."
+TermsOfServiceHelp="Fai clic per aprire i termini di servizio di UT nel tuo browser."
+TermsOfServiceURL="https://legal.epicgames.com/en-US/epicgames/tos"
 
 [UMenuOptionsMenu]
 ; EN: PreferencesName="P&references"
