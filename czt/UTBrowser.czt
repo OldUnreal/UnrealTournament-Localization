@@ -13,6 +13,8 @@ AskNgStatsText="Tento server má povolenou akumulaci statistik. Vaše heslo ngWo
 ActiveText="Aktivní"
 ; EN: InactiveText="Inactive"
 InactiveText="Neaktivní"
+; EN: SpecsName="Spectators"
+SpecsName="Diváci"
 
 [UTBrowserMainWindow]
 ; EN: WindowTitleString="Unreal Tournament Server Browser"

@@ -125,6 +125,10 @@ ReceiveSize="Velikost %iK, kompletní %3,1f%% = %iK, zbývající balíčky %i"
 ; EN: ConnectingText="Connecting (F10 to cancel):"
 ConnectingText="Pripojuji (F10 pro zruseni):"
 ConnectingURL="unreal://%ls/%ls"
+; EN: ReceiveTotalPackages="%i of %i Packages Downloaded"
+ReceiveTotalPackages="Staženo %i z %i balíčků"
+; EN: ReceiveTotalSize="Total Size %iK, Complete %3.1f%% = %iK"
+ReceiveTotalSize="Celková velikost %iK, hotovo %3.1f%% = %iK"
 
 [WarpZoneInfo]
 OtherSideURL=""
